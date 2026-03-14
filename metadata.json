@@ -1,0 +1,5 @@
+{
+  "name": "QuizMind AI",
+  "description": "An interactive, AI-powered quiz application that generates dynamic questions on any topic using Gemini.",
+  "requestFramePermissions": []
+}
